@@ -1,0 +1,6 @@
+Apache License 2.0
+
+本仓库脚本、文档与 FangAsk adapter 采用 Apache License 2.0 发布。
+基座模型 Qwen/Qwen3.8-27B 版权归其原作者所有，同为 Apache-2.0，
+使用 adapter 时须保留基座的版权与许可声明。完整条款见
+https://www.apache.org/licenses/LICENSE-2.0
